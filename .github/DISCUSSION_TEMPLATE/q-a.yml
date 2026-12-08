@@ -1,0 +1,32 @@
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Ask about using, building or contributing to Zakath Online.
+
+        **This forum cannot answer questions about your own Zakat.** The project does not issue religious rulings. For your own situation, please consult a qualified scholar.
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - Calculator website (Zakath-Web)
+        - Calculation engine (Zakath-Engine)
+        - Methodologies and review (Zakath-Methodologies)
+        - Price and exchange rate integrations (Zakath-Integrations)
+        - Documentation (Zakath-Docs)
+        - Contributing or the organisation
+    validations:
+      required: true
+  - type: textarea
+    id: question
+    attributes:
+      label: Your question
+      description: What are you trying to do, and what have you tried?
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Context
+      description: Versions, commands, links or screenshots. Never include real financial details, API keys or passwords.

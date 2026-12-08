@@ -8,3 +8,4 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and
 ### Added
 
 - Initial repository scaffolding, tooling, CI and documentation.
+- Discussion forms for the Q&A and Ideas categories.

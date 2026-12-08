@@ -7,7 +7,7 @@
 
 ## Questions and ideas
 
-Ask questions, share ideas and talk with other contributors in [GitHub Discussions](https://github.com/Zakath-Online/.github/discussions).
+Ask questions, share ideas and talk with other contributors in [GitHub Discussions](https://github.com/Zakath-Online/.github/discussions). The Q&A and Ideas categories open a short form to help you include what others need to answer.
 
 ## Questions about Zakat rulings
 
