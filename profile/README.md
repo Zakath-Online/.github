@@ -58,6 +58,14 @@ We welcome developers, designers, translators, accessibility testers, writers an
 3. Say hello or ask a question in [Discussions](https://github.com/Zakath-Online/.github/discussions).
 4. To discuss what *should* be calculated, open a methodology proposal in [Zakath-Methodologies](https://github.com/Zakath-Online/Zakath-Methodologies).
 
+## Contact
+
+| | |
+| --- | --- |
+| General | [hello@zakath.online](mailto:hello@zakath.online) |
+| Security | [security@zakath.online](mailto:security@zakath.online) (or private reporting on GitHub) |
+| Code of Conduct | [conduct@zakath.online](mailto:conduct@zakath.online) |
+
 ## Project status
 
 Zakath Online is in **early development**. The engine and web calculator work end to end with a synthetic test methodology. No real methodology has been approved yet, and the site is not yet hosted. See the [roadmap](https://github.com/Zakath-Online/Zakath-Docs/blob/main/roadmap.md) for what comes next.
