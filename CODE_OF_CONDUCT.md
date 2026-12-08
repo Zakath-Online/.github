@@ -40,7 +40,7 @@ This Code of Conduct applies in all community spaces, including repositories, is
 
 ## Reporting
 
-Report unacceptable behaviour privately to the organisation owners, listed at <https://github.com/orgs/Zakath-Online/people>. You can also use GitHub's [report content](https://docs.github.com/en/communities/maintaining-your-safety-on-github/reporting-abuse-or-spam) feature. A dedicated conduct address on the zakath.online domain will be published here when it is set up.
+Report unacceptable behaviour privately by emailing [conduct@zakath.online](mailto:conduct@zakath.online). Reports are read by the [maintainers](MAINTAINERS.md). If a report concerns a maintainer, they will step back from handling it. You can also use GitHub's [report content](https://docs.github.com/en/communities/maintaining-your-safety-on-github/reporting-abuse-or-spam) feature.
 
 All reports will be reviewed and investigated promptly and fairly. Maintainers will respect the privacy and security of the person reporting.
 

@@ -15,6 +15,16 @@ Zakath Online **does not issue religious rulings**. For a ruling on your persona
 
 To discuss how a methodology should treat a type of asset or liability, open a methodology proposal in [Zakath-Methodologies](https://github.com/Zakath-Online/Zakath-Methodologies).
 
+## Contact
+
+For anything that does not fit an issue or discussion, email [hello@zakath.online](mailto:hello@zakath.online).
+
+| Topic | Address |
+| --- | --- |
+| General enquiries, partnerships, reviewer introductions | [hello@zakath.online](mailto:hello@zakath.online) |
+| Security vulnerabilities (if GitHub reporting is not possible) | [security@zakath.online](mailto:security@zakath.online) |
+| Code of Conduct reports | [conduct@zakath.online](mailto:conduct@zakath.online) |
+
 ## Bugs and feature requests
 
 Open an issue in the relevant repository using the issue forms:

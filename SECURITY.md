@@ -20,6 +20,8 @@ Use GitHub's private vulnerability reporting on the affected repository:
 | Zakath-Methodologies | <https://github.com/Zakath-Online/Zakath-Methodologies/security/advisories/new> |
 | Zakath-Docs | <https://github.com/Zakath-Online/Zakath-Docs/security/advisories/new> |
 
+If you cannot use GitHub, email [security@zakath.online](mailto:security@zakath.online). Please do not include exploit details in unencrypted email beyond what is needed for us to respond; we can arrange a secure channel.
+
 Please include:
 
 - a description of the issue and its impact;
