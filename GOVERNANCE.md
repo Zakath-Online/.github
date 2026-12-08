@@ -17,6 +17,10 @@ This document describes how decisions are made in Zakath Online. It will evolve 
 2. **Significant technical changes** (architecture, new dependencies, data flows involving user information): proposed in an issue first, with time for comment.
 3. **Methodologies:** only through the documented [review process](https://github.com/Zakath-Online/Zakath-Methodologies). Maintainers decide how software works. They do not decide religious rulings.
 
+## Current maintainers
+
+See [MAINTAINERS.md](MAINTAINERS.md).
+
 ## Becoming a maintainer
 
 Contributors who have made sustained, high-quality contributions and shown good judgement may be invited by existing maintainers. Invitations are recorded in the relevant repository.
