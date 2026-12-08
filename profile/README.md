@@ -7,6 +7,8 @@
 <p>
   <a href="https://zakath.online"><strong>zakath.online</strong></a> ·
   <a href="https://docs.zakath.online">Docs</a> ·
+  <a href="https://github.com/Zakath-Online/Zakath-Docs/blob/main/roadmap.md">Roadmap</a> ·
+  <a href="https://github.com/Zakath-Online/.github/discussions">Discussions</a> ·
   <a href="https://github.com/Zakath-Online/.github/blob/main/CONTRIBUTING.md">Contribute</a> ·
   <a href="https://github.com/Zakath-Online/.github/blob/main/CODE_OF_CONDUCT.md">Code of Conduct</a> ·
   <a href="https://github.com/Zakath-Online/.github/blob/main/SECURITY.md">Security</a>
@@ -52,11 +54,12 @@ flowchart LR
 We welcome developers, designers, translators, accessibility testers, writers and people with Islamic scholarship.
 
 1. Read the [contributing guide](https://github.com/Zakath-Online/.github/blob/main/CONTRIBUTING.md) and the [Code of Conduct](https://github.com/Zakath-Online/.github/blob/main/CODE_OF_CONDUCT.md).
-2. Pick an issue labelled `good first issue` or `help wanted` in any repository.
-3. To discuss what *should* be calculated, open a methodology proposal in [Zakath-Methodologies](https://github.com/Zakath-Online/Zakath-Methodologies).
+2. Pick an issue labelled [`good first issue`](https://github.com/search?q=org%3AZakath-Online+label%3A%22good+first+issue%22+state%3Aopen&type=issues) or [`help wanted`](https://github.com/search?q=org%3AZakath-Online+label%3A%22help+wanted%22+state%3Aopen&type=issues).
+3. Say hello or ask a question in [Discussions](https://github.com/Zakath-Online/.github/discussions).
+4. To discuss what *should* be calculated, open a methodology proposal in [Zakath-Methodologies](https://github.com/Zakath-Online/Zakath-Methodologies).
 
 ## Project status
 
-Zakath Online is in **early development**. The engine and web calculator work end to end with a synthetic test methodology. No real methodology has been approved yet, and the site is not yet hosted. Follow the repositories for progress.
+Zakath Online is in **early development**. The engine and web calculator work end to end with a synthetic test methodology. No real methodology has been approved yet, and the site is not yet hosted. See the [roadmap](https://github.com/Zakath-Online/Zakath-Docs/blob/main/roadmap.md) for what comes next.
 
 <div align="center"><sub>Built in the open by Zakath Online contributors · Code under Apache-2.0 · Docs under CC BY 4.0</sub></div>

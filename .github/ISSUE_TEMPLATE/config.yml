@@ -1,5 +1,8 @@
 blank_issues_enabled: false
 contact_links:
+  - name: Ask a question or share an idea
+    url: https://github.com/Zakath-Online/.github/discussions
+    about: Use GitHub Discussions for questions, ideas and general conversation.
   - name: Report a security vulnerability
     url: https://github.com/Zakath-Online/.github/blob/main/SECURITY.md
     about: Please report security issues privately, never in a public issue.

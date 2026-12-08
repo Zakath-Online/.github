@@ -5,6 +5,10 @@
 - Read the FAQ and learning pages at [zakath.online](https://zakath.online). The site is not hosted yet.
 - Read the documentation at [docs.zakath.online](https://docs.zakath.online). This is not hosted yet either; meanwhile, see [Zakath-Docs](https://github.com/Zakath-Online/Zakath-Docs).
 
+## Questions and ideas
+
+Ask questions, share ideas and talk with other contributors in [GitHub Discussions](https://github.com/Zakath-Online/.github/discussions).
+
 ## Questions about Zakat rulings
 
 Zakath Online **does not issue religious rulings**. For a ruling on your personal circumstances, please consult a qualified scholar you trust.
