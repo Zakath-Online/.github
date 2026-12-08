@@ -1,7 +1,7 @@
 name: Methodology proposal
 description: Propose how a methodology should treat an asset, liability, nisab or hawl question.
 title: 'methodology: '
-labels: [methodology]
+labels: [methodology, triage]
 body:
   - type: markdown
     attributes:

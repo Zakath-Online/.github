@@ -1,7 +1,7 @@
 name: Documentation
 description: Report missing, unclear or incorrect documentation.
 title: 'docs: '
-labels: [documentation]
+labels: [documentation, triage]
 body:
   - type: input
     id: location

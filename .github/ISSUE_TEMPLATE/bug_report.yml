@@ -1,7 +1,7 @@
 name: Bug report
 description: Something is broken or behaves unexpectedly.
 title: 'bug: '
-labels: [bug]
+labels: [bug, triage]
 body:
   - type: markdown
     attributes:
