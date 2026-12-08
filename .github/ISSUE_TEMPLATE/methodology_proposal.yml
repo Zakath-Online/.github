@@ -1,0 +1,51 @@
+name: Methodology proposal
+description: Propose how a methodology should treat an asset, liability, nisab or hawl question.
+title: 'methodology: '
+labels: [methodology]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Methodology proposals are reviewed under the process documented in Zakath-Methodologies.
+        **Cite only sources you can link to or reference precisely.** Do not attribute positions to scholars or institutions without a verifiable source. Proposals are documentation and do not constitute a ruling.
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - Asset treatment
+        - Liability deductibility
+        - Nisab
+        - Hawl
+        - Rate or rounding
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: question
+    attributes:
+      label: Question
+      description: The precise question the methodology must answer.
+    validations:
+      required: true
+  - type: textarea
+    id: positions
+    attributes:
+      label: Positions and sources
+      description: Each relevant position, with verifiable references (text, edition, page or URL).
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed treatment
+      description: How the methodology configuration should express this, for example include with a proportion, exclude, or deduct.
+  - type: checkboxes
+    id: integrity
+    attributes:
+      label: Integrity
+      options:
+        - label: Every source I cite exists and is referenced accurately.
+          required: true
+        - label: I have not claimed any scholar's or institution's endorsement without written, published confirmation.
+          required: true
