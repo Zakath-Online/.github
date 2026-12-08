@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Report a security vulnerability
+    url: https://github.com/Zakath-Online/.github/blob/main/SECURITY.md
+    about: Please report security issues privately, never in a public issue.
+  - name: Ask about a Zakat ruling
+    url: https://github.com/Zakath-Online/.github/blob/main/SUPPORT.md#questions-about-zakat-rulings
+    about: Zakath Online does not issue rulings. Learn where to take personal questions and how to propose methodology changes.
