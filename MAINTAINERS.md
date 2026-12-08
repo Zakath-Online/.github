@@ -1,6 +1,6 @@
 # Maintainers
 
-Maintainers review and merge pull requests, triage issues and uphold the [Code of Conduct](CODE_OF_CONDUCT.md). Roles are described in [GOVERNANCE.md](GOVERNANCE.md).
+Maintainers review and merge pull requests, triage issues and uphold the [Code of Conduct](CODE_OF_CONDUCT.md). Roles are described in [GOVERNANCE.md](GOVERNANCE.md). Maintainers belong to the [`@Zakath-Online/maintainers`](https://github.com/orgs/Zakath-Online/teams/maintainers) team, which owns every repository through `CODEOWNERS`.
 
 | GitHub | Role | Repositories |
 | --- | --- | --- |
