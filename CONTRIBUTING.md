@@ -31,7 +31,7 @@ Thank you for your interest in Zakath Online. This guide applies to every reposi
 
 ## Branch protection
 
-`main` is protected in every repository. Changes land only through pull requests, and review threads must be resolved before merging.
+`main` is protected in every repository. Changes land only through pull requests, which need passing checks, resolved review threads and an approving review from a code owner (a [maintainer](MAINTAINERS.md)). The approval must come from someone other than the last person to push, and new commits dismiss earlier approvals. Organisation owners are exempt from the review requirement but not from the checks.
 
 ## Licensing of contributions
 
