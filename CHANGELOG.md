@@ -9,3 +9,7 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and
 
 - Initial repository scaffolding, tooling, CI and documentation.
 - Discussion forms for the Q&A and Ideas categories.
+
+### Changed
+
+- Pull requests now need an approving review from a maintainer; organisation owners are exempt.
