@@ -32,11 +32,11 @@ Zakat is a pillar of Islam, yet many people calculate it with spreadsheets, roug
 
 | Repository | What it is | Stack | Status |
 | --- | --- | --- | --- |
-| [**Zakath-Web**](https://github.com/Zakath-Online/Zakath-Web) | Website and calculator at [zakath.online](https://zakath.online) | Next.js 16, React 19, Tailwind CSS 4 | 🟡 Preview |
-| [**Zakath-Engine**](https://github.com/Zakath-Online/Zakath-Engine) | Deterministic, methodology-driven calculation engine | TypeScript, decimal.js | 🟡 Preview |
+| [**Zakath-Web**](https://github.com/Zakath-Online/Zakath-Web) | Website and calculator at [zakath.online](https://zakath.online) | Next.js 16, React 19, Tailwind CSS 4, Cloudflare Workers | 🟢 Live preview (v0.1.0) |
+| [**Zakath-Engine**](https://github.com/Zakath-Online/Zakath-Engine) | Deterministic, methodology-driven calculation engine | TypeScript, decimal.js | 🟡 Preview (v0.1.0) |
 | [**Zakath-Methodologies**](https://github.com/Zakath-Online/Zakath-Methodologies) | Documented methodologies and the scholarly review process | Markdown | 🟠 Drafting |
-| [**Zakath-Integrations**](https://github.com/Zakath-Online/Zakath-Integrations) | Gold, silver and currency price adapters | TypeScript | 🟡 Preview (mocks only) |
-| [**Zakath-Docs**](https://github.com/Zakath-Online/Zakath-Docs) | Contributor handbook and technical docs at [docs.zakath.online](https://docs.zakath.online) | Markdown | 🟠 Drafting |
+| [**Zakath-Integrations**](https://github.com/Zakath-Online/Zakath-Integrations) | Gold, silver and currency price adapters | TypeScript | 🟡 Preview (v0.1.0, mocks only) |
+| [**Zakath-Docs**](https://github.com/Zakath-Online/Zakath-Docs) | Contributor handbook and technical docs at [docs.zakath.online](https://docs.zakath.online) | Markdown, Jekyll, GitHub Pages | 🟢 Live (content drafting) |
 | [**.github**](https://github.com/Zakath-Online/.github) | Organisation policies, templates and this profile | Markdown | 🟢 Active |
 
 ## How it fits together
@@ -68,6 +68,6 @@ We welcome developers, designers, translators, accessibility testers, writers an
 
 ## Project status
 
-Zakath Online is in **early development**. The engine and web calculator work end to end with a synthetic test methodology. No real methodology has been approved yet, and the site is not yet hosted. See the [roadmap](https://github.com/Zakath-Online/Zakath-Docs/blob/main/roadmap.md) for what comes next.
+Zakath Online is in **early development**. The engine and web calculator work end to end with a synthetic test methodology. No real methodology has been approved yet. The preview is live at [zakath.online](https://zakath.online) and the docs at [docs.zakath.online](https://docs.zakath.online). See the [roadmap](https://github.com/Zakath-Online/Zakath-Docs/blob/main/roadmap.md) for what comes next.
 
 <div align="center"><sub>Built in the open by Zakath Online contributors · Code under Apache-2.0 · Docs under CC BY 4.0</sub></div>
